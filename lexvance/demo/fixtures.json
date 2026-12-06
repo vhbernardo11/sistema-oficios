@@ -1,0 +1,38 @@
+{
+  "fictional": true,
+  "office": "Avelar & Monteluz Advocacia",
+  "state": "SP",
+  "clients": [
+    {
+      "id": "DEMO-001",
+      "name": "Cliente fictício A"
+    },
+    {
+      "id": "DEMO-002",
+      "name": "Cliente fictício B"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CASO-DEMO-001",
+      "system": "eproc",
+      "events": [
+        {
+          "event": 1,
+          "document": "INIC1",
+          "page": 1
+        },
+        {
+          "event": 2,
+          "document": "CONTR1",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "CASO-DEMO-002",
+      "system": "e-SAJ",
+      "reference": "Fls. 1–10"
+    }
+  ]
+}
